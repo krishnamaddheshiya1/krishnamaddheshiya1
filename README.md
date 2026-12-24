@@ -1,16 +1,22 @@
-## Hi there 👋
+# Krishna Maddheshiya
 
-<!--
-**krishnamaddheshiya1/krishnamaddheshiya1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Founder, [Opsiys](https://opsiys.in)** — AI automation & lead generation systems for businesses.
 
-Here are some ideas to get you started:
+I build systems that turn enquiries into customers: AI chat/voice agents, WhatsApp & CRM follow-up automation, lead generation, websites and Meta ads — so no lead waits, and no follow-up is forgotten.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I work with
+- AI automation (chat/voice agents, workflow automation)
+- Lead generation & CRM systems
+- TypeScript, JavaScript, HTML/CSS
+- Digital marketing systems (Meta ads, SEO, social media)
+
+## Featured work
+- **ProjectGenie** — AI-powered final-year project advisor (PromptWar × Parul University hackathon)
+- **Email-Automation** — automated outreach email system
+- **Omnireach-Automation** — multi-channel outreach automation
+- **AI-Queue-Decision-Assistant** — AI decision support for queues
+
+## Connect
+- Website: [opsiys.in](https://opsiys.in)
+- Instagram: [@opsiys](https://instagram.com/opsiys)
+- Email: contact@opsiys.in
