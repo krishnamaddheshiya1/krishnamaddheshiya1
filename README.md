@@ -1,3 +1,5 @@
+![Krishna Maddheshiya — Founder, Opsiys](banner.png)
+
 # Krishna Maddheshiya
 
 **Founder, [Opsiys](https://opsiys.in)** — AI automation & lead generation systems for businesses.
